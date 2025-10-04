@@ -1,0 +1,6 @@
+com\example\flashcards\controller\FlashcardController.class
+com\example\flashcards\controller\FlashcardAIController.class
+com\example\flashcards\FlashcardAppApplication.class
+com\example\flashcards\service\FlashcardAIService.class
+com\example\flashcards\service\FlashcardService.class
+com\example\flashcards\Flashcard.class

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flashcard Generator</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Anime.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <!-- Rive -->
+  <script src="https://unpkg.com/@rive-app/webgl"></script>
+  <!-- Three.js -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.154.0/build/three.min.js"></script>
+</head>
+<body>
+
+<!-- Background layers -->
+<canvas id="particleCanvas"></canvas>
+<canvas id="threeCanvas"></canvas>
+<div class="blob"></div>
+<div class="wave wave1"></div>
+<div class="wave wave2"></div>
+<div class="wave wave3"></div>
+
+<!-- Rive objects (optional) -->
+<canvas id="riveCorner1"></canvas>
+<canvas id="riveCorner2"></canvas>
+<canvas id="riveFree1"></canvas>
+<canvas id="riveFree2"></canvas>
+
+<!-- Flashcard UI -->
+<div id="container">
+  <h1 class="title">Flashcard Generator</h1>
+  <p class="subtitle">Clarity. Focus. Impact.</p>
+
+  <div class="inputs">
+    <input id="term" placeholder="Term" />
+    <input id="definition" placeholder="Definition" />
+    <button id="addBtn">Add Flashcard</button>
+  </div>
+
+  <div class="inputs">
+    <textarea id="bulkInput" placeholder="Enter cards (term - definition per line or topic for AI)"></textarea>
+    <br>
+    <button id="generateBtn">Generate Cards</button>
+    <button id="aiBtn">Generate with AI 🤖</button>
+  </div>
+
+  <div id="cards"></div>
+</div>
+
+<!-- Scripts -->
+<script src="script.js"></script>
+</body>
+</html>
